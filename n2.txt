@@ -1,0 +1,13 @@
+import numpy as np
+from functools import reduce
+
+np.list1=[2,3,6,9]
+
+sq=list(map(lambda square:square**2,np.list1))
+print("using map function",sq)
+
+even=list(filter(lambda x:x%2==0,np.list1))
+print("Using filter function",even)
+
+re = reduce(lambda x,y:x+y,np.list1)
+print("Using reduce function",re)
